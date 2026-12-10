@@ -6,7 +6,7 @@ Program now stores values into a .txt file, as well as a vector. Program is more
 
 ## Description
 
-**version 2.0**
+**version 3.0**
 
 Gets two color values, compares them, and stores them.
 
